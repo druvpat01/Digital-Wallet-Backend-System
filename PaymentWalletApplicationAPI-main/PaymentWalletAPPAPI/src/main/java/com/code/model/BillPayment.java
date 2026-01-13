@@ -3,12 +3,12 @@
 
 	BILL PAYMENT
 	------------------
-	billId (Interger)	- PRIMARY KEY
-	billType (BillType)
-	transactionType (TransactioType)
-	amount (Double)
-	time	(LocalDateTime)
-	walletId (Integer)
+	billId 				(Interger) - PRIMARY KEY
+	billType 			(BillType)
+	transactionType 	(TransactioType)
+	amount 				(Double)
+	time				(LocalDateTime)
+	walletId 			(Integer)
 
  */
 package com.code.model;

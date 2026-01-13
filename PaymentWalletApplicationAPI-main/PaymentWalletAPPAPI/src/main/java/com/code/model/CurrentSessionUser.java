@@ -3,11 +3,11 @@
 	
 	Current Session User 	(tracks active user sessions - who is currently logged in)
 	---------------------------------------------
-	id (Integer)	 - PRIMARY KEY
-	userId (Integer) - UNIQUE
-	uuid (String)
-	mobileNo (String)
-	localDateTime (LocalDateTime)
+	id 					(Integer) - PRIMARY KEY
+	userId 				(Integer) - UNIQUE
+	uuid 				(String)
+	mobileNo 			(String)
+	localDateTime		(LocalDateTime)
 
  */
 package com.code.model;

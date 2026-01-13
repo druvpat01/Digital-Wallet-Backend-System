@@ -3,11 +3,11 @@
 
 	CUSTOMER	[ONE TO ONE]	WALLET		(Every customer has exactly one wallet)
 	--------------------------
-	userId (Integer) - PRIMARY KEY
-	userName (String)
-	mobileNo (String)
-	password (String)
-	email (String)
+	userId  		(Integer) - PRIMARY KEY
+	userName 		(String)
+	mobileNo 		(String)
+	password 		(String)
+	email 			(String)
 	
  */
 package com.code.model;

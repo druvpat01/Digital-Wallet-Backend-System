@@ -3,10 +3,10 @@
 
 		BENEFICIARY DETAIL
 		--------------------------
-		beneficiaryId (Integer) - PRIMARY KEY
-		beneficiaryName (String)
-		beneficiaryMobileNo (String)
-		walletId (Integer)
+		beneficiaryId 			(Integer) - PRIMARY KEY
+		beneficiaryName 		(String)
+		beneficiaryMobileNo 	(String)
+		walletId 				(Integer)
 
 	*/
 	package com.code.model;

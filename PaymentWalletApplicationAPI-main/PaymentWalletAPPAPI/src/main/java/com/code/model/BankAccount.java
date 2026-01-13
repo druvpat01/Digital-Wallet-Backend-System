@@ -3,12 +3,12 @@
 
 		BANK ACCOUNT
 		----------------------------
-		accountNumber (Integer) - primary key
-		mobileNumber (String)
-		ifscCode (String)
-		bankName (String)
-		bankBalance (Double)
-		walletId (Integer)
+		accountNumber 		(Integer) - primary key
+		mobileNumber 		(String)
+		ifscCode 			(String)
+		bankName 			(String)
+		bankBalance 		(Double)
+		walletId 			(Integer)
 		
  */
 package com.code.model;

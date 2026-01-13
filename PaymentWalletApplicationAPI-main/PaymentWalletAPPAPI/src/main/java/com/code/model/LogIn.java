@@ -3,10 +3,10 @@
 
 	LogIn
 	--------------------------
-	userId (Integer) - PRIMARY KEY
-	mobileNo (String)
-	password (String)
-	email (String)
+	userId 		(Integer) - PRIMARY KEY
+	mobileNo 	(String)
+	password 	(String)
+	email 		(String)
 	
  */
 
